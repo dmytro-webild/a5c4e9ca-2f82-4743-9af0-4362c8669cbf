@@ -26,20 +26,20 @@ type ScreenWellHeroProps = {
 };
 
 const DEFAULT_SCREENS = [
-  "photo://modern website mockup on laptop screen",
-  "photo://restaurant website homepage interface mockup",
-  "photo://responsive website design on computer display",
-  "photo://clean digital website homepage UI design",
-  "photo://web development portfolio website mockup",
-  "photo://gourmet restaurant online menu website mockup",
-  "photo://local business landing page layout on screen",
-  "photo://modern web application dashboard UI",
-  "photo://creative website layout design on monitor",
-  "photo://sleek digital website portfolio showcase",
-  "photo://responsive web design concept on laptop",
-  "photo://minimalist website interface design on tablet",
-  "photo://business website landing page design",
-  "photo://digital UI UX website template design"
+  "https://img.b2bpic.net/free-photo/virtual-classroom-study-space_23-2149178662.jpg",
+  "https://img.b2bpic.net/free-photo/tablet-near-asian-dishes_23-2147747038.jpg",
+  "https://img.b2bpic.net/free-photo/minimal-style-device-screen_23-2151913289.jpg",
+  "https://img.b2bpic.net/free-vector/new-landing-page-luxury-background-template_125964-4363.jpg",
+  "https://img.b2bpic.net/free-psd/japan-inspired-website-design-template_23-2149075125.jpg",
+  "https://img.b2bpic.net/free-photo/desk-flat-lay-with-tablet_52683-86163.jpg",
+  "https://img.b2bpic.net/free-vector/small-business-landing-page-template_23-2148583283.jpg",
+  "https://img.b2bpic.net/free-photo/3d-graph-computer-illustration_23-2151884866.jpg",
+  "https://img.b2bpic.net/free-photo/web-design-internet-website-responsive-software-concept_53876-124757.jpg",
+  "https://img.b2bpic.net/free-photo/job-search-concept-find-your-career-online-website_169016-39301.jpg",
+  "https://img.b2bpic.net/free-photo/job-search-computer-application-website-page-laptop-screen_169016-38964.jpg",
+  "https://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-30357.jpg",
+  "https://img.b2bpic.net/free-psd/flat-design-marketing-template_23-2149319889.jpg",
+  "https://img.b2bpic.net/free-vector/gradient-ui-ux-landing-page_52683-70956.jpg"
 ];
 
 const RADIUS = 5;
