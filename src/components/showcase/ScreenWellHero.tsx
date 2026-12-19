@@ -26,20 +26,20 @@ type ScreenWellHeroProps = {
 };
 
 const DEFAULT_SCREENS = [
-  "https://img.b2bpic.net/free-photo/diverse-team-tech-enginners-talking-about-programming-it-development-agency-african-american-programmer-compiling-app-language-with-software-developer-innovating-online-server-algorithms_482257-64438.jpg",
-  "https://img.b2bpic.net/free-photo/businesswoman-looking-her-partner-sitting-chair-caf_23-2147876647.jpg",
-  "https://img.b2bpic.net/free-photo/close-up-man-with-tablet_23-2148479532.jpg",
-  "https://img.b2bpic.net/free-photo/man-having-iced-coffee-break-while-using-laptop_23-2149567261.jpg",
-  "https://img.b2bpic.net/free-photo/high-angle-woman-ordering-sushi_23-2149870728.jpg",
-  "https://img.b2bpic.net/free-photo/businessman-laptop-planning-strategy-working-concept_53876-23016.jpg",
-  "https://img.b2bpic.net/free-photo/waitress-holding-cake_23-2147821279.jpg",
-  "https://img.b2bpic.net/free-photo/confident-business-leader-crossing-arms-chest_1262-3509.jpg",
-  "https://img.b2bpic.net/free-photo/designer-working-3d-model_23-2149371902.jpg",
-  "https://img.b2bpic.net/free-photo/portrait-handsome-african-barista-standing-with-crossed-arms-counter-trendy-coffee-shop_613910-21100.jpg",
-  "https://img.b2bpic.net/free-photo/portrait-businesswoman-manager-talking-coworker-office-sitting-with-laptop_1258-194648.jpg",
-  "https://img.b2bpic.net/free-photo/faceless-person-writing-notebook-near-stationery-laptop-table_23-2148128433.jpg",
-  "https://img.b2bpic.net/free-photo/handsome-business-man-stnading-pffice-holding-tablet_1303-25402.jpg",
-  "https://img.b2bpic.net/free-photo/portrait-curly-black-woman-smiling-camera-home_197531-33133.jpg"
+  "https://img.b2bpic.net/free-photo/virtual-classroom-study-space_23-2149178662.jpg",
+  "https://img.b2bpic.net/free-photo/tablet-near-asian-dishes_23-2147747038.jpg",
+  "https://img.b2bpic.net/free-photo/minimal-style-device-screen_23-2151913289.jpg",
+  "https://img.b2bpic.net/free-vector/new-landing-page-luxury-background-template_125964-4363.jpg",
+  "https://img.b2bpic.net/free-psd/japan-inspired-website-design-template_23-2149075125.jpg",
+  "https://img.b2bpic.net/free-photo/desk-flat-lay-with-tablet_52683-86163.jpg",
+  "https://img.b2bpic.net/free-vector/small-business-landing-page-template_23-2148583283.jpg",
+  "https://img.b2bpic.net/free-photo/3d-graph-computer-illustration_23-2151884866.jpg",
+  "https://img.b2bpic.net/free-photo/web-design-internet-website-responsive-software-concept_53876-124757.jpg",
+  "https://img.b2bpic.net/free-photo/job-search-concept-find-your-career-online-website_169016-39301.jpg",
+  "https://img.b2bpic.net/free-photo/job-search-computer-application-website-page-laptop-screen_169016-38964.jpg",
+  "https://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-30357.jpg",
+  "https://img.b2bpic.net/free-psd/flat-design-marketing-template_23-2149319889.jpg",
+  "https://img.b2bpic.net/free-vector/gradient-ui-ux-landing-page_52683-70956.jpg"
 ];
 
 const RADIUS = 5;
@@ -87,7 +87,7 @@ export default function ScreenWellHero({
   title = "Impulsamos el éxito de tu negocio local",
   mutedTitle = "y restaurante.",
   description = "Creamos soluciones digitales de alto impacto que transforman visitantes en clientes leales. Diseño moderno, limpio y enfocado en resultados.",
-  primaryButton = { text: "Empezar Proyecto", href: "#contact" },
+  primaryButton = { text: "Contactar Ahora", href: "#contact" },
   secondaryButton = { text: "Ver Servicios", href: "#services" },
   length = 2.5,
   ariaLabel,

@@ -86,6 +86,22 @@ export default function NavbarLoginTab({
                 </>
               )}
             </a>
+            <div className="hidden lg:flex items-center gap-6 ml-6">
+              {navItems.map((item, i) => (
+                <a
+                  key={`${i}-${item.href}`}
+                  href={item.href}
+                  className={`text-[length:var(--text-small)] font-medium transition-colors hover:text-foreground ${
+                    item.href === "#contact"
+                      ? "text-foreground font-semibold flex items-center gap-1.5 bg-card border border-border px-3 py-1 rounded-full shadow-xs hover:border-foreground/40"
+                      : "text-muted-foreground"
+                  }`}
+                >
+                  {item.href === "#contact" && <span className="size-2 rounded-full bg-emerald-500 animate-pulse" />}
+                  {item.name}
+                </a>
+              ))}
+            </div>
             <div className="ml-auto flex shrink-0 items-center gap-2">
               {secondaryButton && (
                 <a href={secondaryButton.href} className="btn-secondary hidden lg:inline-flex">

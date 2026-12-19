@@ -15,8 +15,24 @@ export default function HomePage() {
           title="Impulsamos el éxito de tu negocio local"
           mutedTitle="y restaurante."
           description="Creamos soluciones digitales de alto impacto que transforman visitantes en clientes leales. Diseño moderno, limpio y enfocado en resultados."
+          screens={[
+            "https://img.b2bpic.net/free-photo/laptop-with-internet-browser-search-bar-screen_169016-39047.jpg",
+            "https://img.b2bpic.net/free-photo/device-with-copy-space-table-with-food_23-2150917875.jpg",
+            "https://img.b2bpic.net/free-photo/free-trial-storage-member-concept_53876-123686.jpg",
+            "https://img.b2bpic.net/free-psd/landing-page-template-world-health-day_23-2149306469.jpg",
+            "https://img.b2bpic.net/free-psd/coffee-shop-web-template_23-2148448479.jpg",
+            "https://img.b2bpic.net/free-photo/pizza-online-order-concept_53876-120006.jpg",
+            "https://img.b2bpic.net/free-vector/local-business-landing-page-template_23-2148592614.jpg",
+            "https://img.b2bpic.net/free-photo/3d-graph-computer-illustration_23-2151884866.jpg",
+            "https://img.b2bpic.net/free-photo/modern-monitor-elegant-table_23-2150706427.jpg",
+            "https://img.b2bpic.net/free-photo/desk-flat-lay-with-tablet_52683-86163.jpg",
+            "https://img.b2bpic.net/free-photo/develop-coding-web-design-coding-web-template_53876-132245.jpg",
+            "https://img.b2bpic.net/free-photo/ebook-reader-isolated-white-background_58702-6404.jpg",
+            "https://img.b2bpic.net/free-vector/gradient-landing-page-with-characters-analyzing-charts_23-2148274503.jpg",
+            "https://img.b2bpic.net/free-photo/growing-launch-startup-new-business-concept_53876-120661.jpg"
+          ]}
           primaryButton={{
-            text: "Empezar Proyecto",
+            text: "Contactar Ahora",
             href: "#contact"
           }}
           secondaryButton={{
