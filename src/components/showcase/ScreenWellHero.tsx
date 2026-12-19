@@ -26,20 +26,20 @@ type ScreenWellHeroProps = {
 };
 
 const DEFAULT_SCREENS = [
-  "https://img.b2bpic.net/free-photo/diverse-team-tech-enginners-talking-about-programming-it-development-agency-african-american-programmer-compiling-app-language-with-software-developer-innovating-online-server-algorithms_482257-64438.jpg",
-  "https://img.b2bpic.net/free-photo/businesswoman-looking-her-partner-sitting-chair-caf_23-2147876647.jpg",
-  "https://img.b2bpic.net/free-photo/close-up-man-with-tablet_23-2148479532.jpg",
-  "https://img.b2bpic.net/free-photo/man-having-iced-coffee-break-while-using-laptop_23-2149567261.jpg",
-  "https://img.b2bpic.net/free-photo/high-angle-woman-ordering-sushi_23-2149870728.jpg",
-  "https://img.b2bpic.net/free-photo/businessman-laptop-planning-strategy-working-concept_53876-23016.jpg",
-  "https://img.b2bpic.net/free-photo/waitress-holding-cake_23-2147821279.jpg",
-  "https://img.b2bpic.net/free-photo/confident-business-leader-crossing-arms-chest_1262-3509.jpg",
-  "https://img.b2bpic.net/free-photo/designer-working-3d-model_23-2149371902.jpg",
-  "https://img.b2bpic.net/free-photo/portrait-handsome-african-barista-standing-with-crossed-arms-counter-trendy-coffee-shop_613910-21100.jpg",
-  "https://img.b2bpic.net/free-photo/portrait-businesswoman-manager-talking-coworker-office-sitting-with-laptop_1258-194648.jpg",
-  "https://img.b2bpic.net/free-photo/faceless-person-writing-notebook-near-stationery-laptop-table_23-2148128433.jpg",
-  "https://img.b2bpic.net/free-photo/handsome-business-man-stnading-pffice-holding-tablet_1303-25402.jpg",
-  "https://img.b2bpic.net/free-photo/portrait-curly-black-woman-smiling-camera-home_197531-33133.jpg"
+  "photo://modern website mockup on laptop screen",
+  "photo://restaurant website homepage interface mockup",
+  "photo://responsive website design on computer display",
+  "photo://clean digital website homepage UI design",
+  "photo://web development portfolio website mockup",
+  "photo://gourmet restaurant online menu website mockup",
+  "photo://local business landing page layout on screen",
+  "photo://modern web application dashboard UI",
+  "photo://creative website layout design on monitor",
+  "photo://sleek digital website portfolio showcase",
+  "photo://responsive web design concept on laptop",
+  "photo://minimalist website interface design on tablet",
+  "photo://business website landing page design",
+  "photo://digital UI UX website template design"
 ];
 
 const RADIUS = 5;
@@ -87,7 +87,7 @@ export default function ScreenWellHero({
   title = "Impulsamos el éxito de tu negocio local",
   mutedTitle = "y restaurante.",
   description = "Creamos soluciones digitales de alto impacto que transforman visitantes en clientes leales. Diseño moderno, limpio y enfocado en resultados.",
-  primaryButton = { text: "Empezar Proyecto", href: "#contact" },
+  primaryButton = { text: "Contactar Ahora", href: "#contact" },
   secondaryButton = { text: "Ver Servicios", href: "#services" },
   length = 2.5,
   ariaLabel,

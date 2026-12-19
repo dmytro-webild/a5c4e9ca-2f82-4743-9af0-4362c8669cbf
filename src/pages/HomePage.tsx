@@ -15,8 +15,24 @@ export default function HomePage() {
           title="Impulsamos el éxito de tu negocio local"
           mutedTitle="y restaurante."
           description="Creamos soluciones digitales de alto impacto que transforman visitantes en clientes leales. Diseño moderno, limpio y enfocado en resultados."
+          screens={[
+            "photo://modern website mockup on laptop screen",
+            "photo://restaurant website homepage interface mockup",
+            "photo://responsive website design on computer display",
+            "photo://clean digital website homepage UI design",
+            "photo://web development portfolio website mockup",
+            "photo://gourmet restaurant online menu website mockup",
+            "photo://local business landing page layout on screen",
+            "photo://modern web application dashboard UI",
+            "photo://creative website layout design on monitor",
+            "photo://sleek digital website portfolio showcase",
+            "photo://responsive web design concept on laptop",
+            "photo://minimalist website interface design on tablet",
+            "photo://business website landing page design",
+            "photo://digital UI UX website template design"
+          ]}
           primaryButton={{
-            text: "Empezar Proyecto",
+            text: "Contactar Ahora",
             href: "#contact"
           }}
           secondaryButton={{
