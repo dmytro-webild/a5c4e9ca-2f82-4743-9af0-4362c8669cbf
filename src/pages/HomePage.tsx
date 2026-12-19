@@ -16,20 +16,20 @@ export default function HomePage() {
           mutedTitle="y restaurante."
           description="Creamos soluciones digitales de alto impacto que transforman visitantes en clientes leales. Diseño moderno, limpio y enfocado en resultados."
           screens={[
-            "photo://modern website mockup on laptop screen",
-            "photo://restaurant website homepage interface mockup",
-            "photo://responsive website design on computer display",
-            "photo://clean digital website homepage UI design",
-            "photo://web development portfolio website mockup",
-            "photo://gourmet restaurant online menu website mockup",
-            "photo://local business landing page layout on screen",
-            "photo://modern web application dashboard UI",
-            "photo://creative website layout design on monitor",
-            "photo://sleek digital website portfolio showcase",
-            "photo://responsive web design concept on laptop",
-            "photo://minimalist website interface design on tablet",
-            "photo://business website landing page design",
-            "photo://digital UI UX website template design"
+            "https://img.b2bpic.net/free-photo/laptop-with-internet-browser-search-bar-screen_169016-39047.jpg",
+            "https://img.b2bpic.net/free-photo/device-with-copy-space-table-with-food_23-2150917875.jpg",
+            "https://img.b2bpic.net/free-photo/free-trial-storage-member-concept_53876-123686.jpg",
+            "https://img.b2bpic.net/free-psd/landing-page-template-world-health-day_23-2149306469.jpg",
+            "https://img.b2bpic.net/free-psd/coffee-shop-web-template_23-2148448479.jpg",
+            "https://img.b2bpic.net/free-photo/pizza-online-order-concept_53876-120006.jpg",
+            "https://img.b2bpic.net/free-vector/local-business-landing-page-template_23-2148592614.jpg",
+            "https://img.b2bpic.net/free-photo/3d-graph-computer-illustration_23-2151884866.jpg",
+            "https://img.b2bpic.net/free-photo/modern-monitor-elegant-table_23-2150706427.jpg",
+            "https://img.b2bpic.net/free-photo/desk-flat-lay-with-tablet_52683-86163.jpg",
+            "https://img.b2bpic.net/free-photo/develop-coding-web-design-coding-web-template_53876-132245.jpg",
+            "https://img.b2bpic.net/free-photo/ebook-reader-isolated-white-background_58702-6404.jpg",
+            "https://img.b2bpic.net/free-vector/gradient-landing-page-with-characters-analyzing-charts_23-2148274503.jpg",
+            "https://img.b2bpic.net/free-photo/growing-launch-startup-new-business-concept_53876-120661.jpg"
           ]}
           primaryButton={{
             text: "Contactar Ahora",
