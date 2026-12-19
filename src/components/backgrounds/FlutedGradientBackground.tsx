@@ -45,10 +45,10 @@ vec3 shade() {
 
 export default function FlutedGradientBackground({
   className = "",
-  light = "var(--background)",
-  soft = "color-mix(in oklab, var(--accent) 25%, var(--background))",
-  rich = "color-mix(in oklab, var(--accent) 55%, var(--background))",
-  deep = "var(--accent)",
+  light = "var(--accent)",
+  soft = "color-mix(in oklab, var(--accent) 80%, #f0835d)",
+  rich = "#a84420",
+  deep = "#5c1f0a",
   speed = 1,
 }: FlutedGradientBackgroundProps) {
   const ref = useRef<HTMLDivElement>(null);
