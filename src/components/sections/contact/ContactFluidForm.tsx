@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { motion, useInView, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { ArrowRight, Sparkle } from "lucide-react";
+import { ArrowRight, Mail, Sparkle } from "lucide-react";
 import FluidPanel from "@/components/kit/FluidPanel";
 import MutedAccentTitle from "@/components/kit/MutedAccentTitle";
 import { useImageReady, useKitMotion } from "@/components/kit/kitMotion";
@@ -19,6 +19,7 @@ type ContactFluidFormProps = {
   emailLabel?: string;
   companyLabel?: string;
   messageLabel?: string;
+  contactEmail?: string;
   placeholders?: { name?: string; company?: string; message?: string };
   submitText?: string;
   successText?: string;
@@ -58,6 +59,7 @@ const ContactFluidForm = ({
   emailLabel = "Work email",
   companyLabel = "Company",
   messageLabel = "Message",
+  contactEmail = "rbbstudios123@gmail.com",
   placeholders,
   submitText = "Send message",
   successText = "Message sent, thank you",
@@ -123,6 +125,18 @@ const ContactFluidForm = ({
               {form.sent ? successText : form.sending ? sendingText : form.failed ? errorText : submitText}
               <ArrowRight size={14} aria-hidden="true" />
             </button>
+            {contactEmail && (
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-border/80 bg-background/60 p-3 text-[length:var(--text-small)]">
+                <span className="text-muted-foreground">O escríbenos directamente:</span>
+                <a
+                  href={`mailto:${contactEmail}`}
+                  className="inline-flex items-center gap-1.5 font-medium text-foreground hover:text-accent transition-colors underline decoration-border hover:decoration-foreground"
+                >
+                  <Mail size={14} aria-hidden="true" className="shrink-0" />
+                  {contactEmail}
+                </a>
+              </div>
+            )}
           </motion.form>
           <motion.div
             ref={mediaRef}
