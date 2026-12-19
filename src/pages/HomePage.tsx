@@ -1,4 +1,4 @@
-import HeroFluidDashboard from "@/components/sections/hero/HeroFluidDashboard";
+import ScreenWellHero from "@/components/showcase/ScreenWellHero";
 import FeaturesFluidUseCases from "@/components/sections/features/FeaturesFluidUseCases";
 import IntegrationsTileGrid from "@/components/sections/features/IntegrationsTileGrid";
 import PricingFluidPlans from "@/components/sections/pricing/PricingFluidPlans";
@@ -9,8 +9,8 @@ import ContactFluidForm from "@/components/sections/contact/ContactFluidForm";
 export default function HomePage() {
   return (
     <>
-      <div id="hero" data-webild-section="HeroFluidDashboard" data-webild-section-id="HeroFluidDashboard-1" data-section="hero">
-        <HeroFluidDashboard
+      <div id="hero" data-webild-section="ScreenWellHero" data-webild-section-id="ScreenWellHero-1" data-section="hero">
+        <ScreenWellHero
           tag="Expertos en Diseño Web"
           title="Impulsamos el éxito de tu negocio local"
           mutedTitle="y restaurante."
@@ -23,147 +23,6 @@ export default function HomePage() {
             text: "Ver Servicios",
             href: "#services"
           }}
-          variant="overview"
-          dashboard={{
-            appName: "RBB Studios",
-            menuLabel: "Menú",
-            navItems: [
-              {
-                label: "Panel",
-                icon: "overview"
-              },
-              {
-                label: "Proyectos",
-                icon: "file"
-              },
-              {
-                label: "Clientes",
-                icon: "users"
-              },
-              {
-                label: "Rendimiento",
-                icon: "chart"
-              }
-            ],
-            activeIndex: 0,
-            generalLabel: "General",
-            generalItems: [
-              {
-                label: "Ajustes",
-                icon: "settings"
-              },
-              {
-                label: "Soporte",
-                icon: "help"
-              }
-            ],
-            pageTitle: "Visión General",
-            greeting: "Hola, Miguel",
-            subline: "Resumen de rendimiento de tu restaurante.",
-            stats: [
-              {
-                label: "Proyectos creados",
-                value: "+150",
-                delta: "+98%",
-                points: [
-                  5,
-                  8,
-                  12,
-                  16,
-                  20,
-                  25,
-                  30
-                ]
-              },
-              {
-                label: "Conversión media",
-                value: "3x",
-                delta: "+24%",
-                points: [
-                  3,
-                  4,
-                  6,
-                  7,
-                  9,
-                  11,
-                  14
-                ]
-              }
-            ],
-            chart: {
-              title: "Visitas mensuales",
-              legend: [
-                "Actual",
-                "Objetivo"
-              ],
-              bars: [
-                {
-                  label: "Ene",
-                  value: 3200,
-                  target: 4000
-                },
-                {
-                  label: "Feb",
-                  value: 4500,
-                  target: 5000
-                },
-                {
-                  label: "Mar",
-                  value: 6100,
-                  target: 6500
-                },
-                {
-                  label: "Abr",
-                  value: 7800,
-                  target: 8000
-                },
-                {
-                  label: "May",
-                  value: 9200,
-                  target: 9500
-                },
-                {
-                  label: "Jun",
-                  value: 11500,
-                  target: 11000
-                }
-              ]
-            },
-            table: {
-              title: "Sitios recientes",
-              columns: [
-                "Proyecto",
-                "Estado"
-              ],
-              rows: [
-                {
-                  title: "Bistró La Escena",
-                  meta: "Restaurante",
-                  value: "Publicado"
-                },
-                {
-                  title: "Café Aromas",
-                  meta: "Cafetería",
-                  value: "En proceso"
-                },
-                {
-                  title: "Sabor Urbano",
-                  meta: "Gastronomía",
-                  value: "Publicado"
-                }
-              ]
-            },
-            promo: {
-              title: "Diseño en marcha",
-              text: "Tu web lista para atraer clientes.",
-              progress: 0.9,
-              button: {
-                text: "Ver Servicios",
-                href: "#services"
-              }
-            }
-          }}
-          introDelay={0.2}
         />
       </div>
 
