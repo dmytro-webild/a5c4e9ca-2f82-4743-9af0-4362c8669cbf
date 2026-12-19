@@ -30,7 +30,7 @@ const INTRO = 1.25;
 
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
-export const modelFit = (w: number, h: number, share: number, wide: number, small: boolean, p: number) => {
+const modelFit = (w: number, h: number, share: number, wide: number, small: boolean, p: number) => {
   const card = share < 0.85 || w < h * 1.5;
   if (card) return Math.min(h * 0.8, (w * 0.86) / wide);
   return Math.min(h * (small ? 0.44 - 0.06 * p : 0.55), (w * 0.42) / wide);
@@ -206,6 +206,7 @@ function Rig({ source, build, progress, spin, started, reduce, ready, scale = 1,
       mesh.position.set(0, -s * 0.53, 0);
       mesh.scale.set(s * Math.max(rig.foot[0], 0.5) * 1.3, s * Math.max(rig.foot[1], 0.5) * 1.3, 1);
       mesh.visible = started;
+      // eslint-disable-next-line react-hooks/immutability
       groundMaterial.opacity = 0.42 * e * (1 - p);
       const glass = mirror.current;
       if (glass && reflection) {
@@ -245,6 +246,7 @@ function Room() {
   useEffect(() => {
     const pmrem = new THREE.PMREMGenerator(gl);
     const target = pmrem.fromScene(new RoomEnvironment(), 0.04);
+    // eslint-disable-next-line react-hooks/immutability
     scene.environment = target.texture;
     scene.environmentIntensity = 0.9;
     pmrem.dispose();
