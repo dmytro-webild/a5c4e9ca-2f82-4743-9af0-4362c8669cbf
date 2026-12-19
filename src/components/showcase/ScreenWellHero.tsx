@@ -130,12 +130,12 @@ export default function ScreenWellHero({
     renderer.domElement.style.cssText = "width:100%;height:100%;display:block";
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.Fog(new THREE.Color(0x111114), 4, 30);
+    scene.fog = new THREE.Fog(new THREE.Color(0x5c1f0a), 4, 30);
     const camera = new THREE.PerspectiveCamera(62, 1, 0.05, 80);
 
     const shaft = new THREE.Mesh(
       new THREE.CylinderGeometry(RADIUS + 0.05, RADIUS + 0.05, topY - floorY + 4, 48, 1, true),
-      new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.15, side: THREE.BackSide, depthTest: false })
+      new THREE.MeshBasicMaterial({ color: 0x421506, transparent: true, opacity: 0.35, side: THREE.BackSide, depthTest: false })
     );
     shaft.position.y = (topY + floorY) / 2;
     shaft.renderOrder = 0;
@@ -380,29 +380,35 @@ export default function ScreenWellHero({
 
   return (
     <section ref={sectionRef} className={cn("relative text-foreground", className)} style={{ height: `${Math.max(1.5, length) * 100}svh` }} aria-label={ariaLabel || title}>
-      <FlutedGradientBackground className="absolute inset-0 z-0" />
+      <FlutedGradientBackground
+        className="absolute inset-0 z-0"
+        light="var(--accent)"
+        soft="color-mix(in oklab, var(--accent) 80%, #f0835d)"
+        rich="#a84420"
+        deep="#5c1f0a"
+      />
 
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0 z-10 pointer-events-auto" />
-        <div className="pointer-events-none absolute inset-0 z-15 bg-[radial-gradient(ellipse_at_center,color-mix(in_srgb,var(--background)_40%,transparent)_0%,transparent_50%,color-mix(in_srgb,var(--background)_80%,transparent)_100%)]" />
+        <div className="pointer-events-none absolute inset-0 z-15 bg-[radial-gradient(ellipse_at_center,transparent_0%,color-mix(in_srgb,var(--accent)_25%,transparent)_50%,color-mix(in_srgb,#3d1305_85%,transparent)_100%)]" />
         <div ref={fadeRef} className="pointer-events-none absolute inset-0 z-20 bg-background opacity-0" />
         <div ref={copyRef} className="pointer-events-none absolute inset-0 z-30 flex flex-col items-center justify-center gap-6 px-5 text-center will-change-transform max-w-[var(--container)] mx-auto">
           {tag && (
-            <div className="pointer-events-auto inline-flex items-center gap-2 rounded-lg border border-border bg-card/80 px-3.5 py-1.5 backdrop-blur-md text-foreground">
-              <Sparkle aria-hidden="true" size={14} className="text-accent fill-current" />
+            <div className="pointer-events-auto inline-flex items-center gap-2 rounded-lg border border-white/25 bg-black/20 px-3.5 py-1.5 backdrop-blur-md text-white">
+              <Sparkle aria-hidden="true" size={14} className="text-white fill-current" />
               <p className="text-[length:var(--text-small)] font-medium leading-none">{tag}</p>
             </div>
           )}
 
-          <h1 className={cn("max-w-[20ch] text-balance text-[length:var(--text-display)] font-[family-name:var(--font-heading)] leading-[1.06] tracking-[-0.04em] text-foreground [filter:drop-shadow(0_10px_30px_color-mix(in_srgb,var(--background)_80%,transparent))]", titleClassName)}>
+          <h1 className={cn("max-w-[20ch] text-balance text-[length:var(--text-display)] font-[family-name:var(--font-heading)] leading-[1.06] tracking-[-0.04em] text-white [filter:drop-shadow(0_10px_30px_rgba(0,0,0,0.5))]", titleClassName)}>
             {title}{" "}
             {mutedTitle && (
-              <span className="text-muted-foreground">{mutedTitle}</span>
+              <span className="text-white/80">{mutedTitle}</span>
             )}
           </h1>
 
           {description && (
-            <p className="max-w-[34rem] text-balance text-[length:var(--text-body-lg)] leading-[1.55] text-muted-foreground">
+            <p className="max-w-[34rem] text-balance text-[length:var(--text-body-lg)] leading-[1.55] text-white/90 [filter:drop-shadow(0_4px_12px_rgba(0,0,0,0.4))]">
               {description}
             </p>
           )}
@@ -410,12 +416,12 @@ export default function ScreenWellHero({
           {(primaryButton || secondaryButton) && (
             <div className="pointer-events-auto flex flex-wrap justify-center gap-3 mt-2">
               {primaryButton && (
-                <a href={primaryButton.href} className="btn-primary">
+                <a href={primaryButton.href} className="btn-primary bg-white text-[#222120] border-white hover:bg-white/90 shadow-lg">
                   {primaryButton.text}
                 </a>
               )}
               {secondaryButton && (
-                <a href={secondaryButton.href} className="btn-secondary">
+                <a href={secondaryButton.href} className="btn-secondary bg-black/25 text-white border-white/30 hover:bg-black/40 backdrop-blur-md">
                   {secondaryButton.text}
                 </a>
               )}
