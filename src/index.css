@@ -9,14 +9,14 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #111114;
+  --primary-cta: #c85a32;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #efecee;
-  --secondary-cta-text: #111114;
-  --background-accent: #c8206a;
+  --secondary-cta: #eae7e3;
+  --secondary-cta-text: #222120;
+  --background-accent: #c85a32;
 
-  --background: #f8f6f7;
-  --foreground: #111114;
+  --background: #f5f4f2;
+  --foreground: #222120;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -25,16 +25,16 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #efecee;
-  --muted-foreground: #5c5c66;
+  --muted: #eae7e3;
+  --muted-foreground: #686561;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --deep: #14040b;
-  --deep-foreground: #f4f4f5;
-  --destructive: #f87171;
-  --destructive-foreground: #0c0c0e;
-  --border: #e6e1e4;
-  --input: #202024;
+  --deep: #241b18;
+  --deep-foreground: #f5f4f2;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e2ded9;
+  --input: #222120;
   --ring: var(--primary-cta);
 
   --font-heading: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif;
