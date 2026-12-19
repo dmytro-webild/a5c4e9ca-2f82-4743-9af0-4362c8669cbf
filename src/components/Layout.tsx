@@ -46,7 +46,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterSubscribeWordmark
           brand="RBB Studios"
-          description="Diseño web profesional y estratégico para restaurantes y negocios locales. Convertimos visitantes en clientes."
+          description="Diseño web profesional y estratégico para restaurantes y negocios locales. Escríbenos a rbbstudios123@gmail.com"
           subscribe={{
             placeholder: "hello@example.com",
             button: "Suscribirse"
@@ -83,6 +83,10 @@ export default function Layout() {
                 {
                   text: "Contacto",
                   href: "#contact"
+                },
+                {
+                  text: "rbbstudios123@gmail.com",
+                  href: "mailto:rbbstudios123@gmail.com"
                 }
               ]
             },

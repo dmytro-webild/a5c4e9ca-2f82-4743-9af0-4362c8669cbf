@@ -519,10 +519,10 @@ export default function HomePage() {
           ]}
           contactCard={{
             title: "¿Tienes más preguntas?",
-            description: "Escríbenos directamente y te responderemos en el menor tiempo posible.",
+            description: "Escríbenos directamente a rbbstudios123@gmail.com y te responderemos en el menor tiempo posible.",
             button: {
-              text: "Escríbenos",
-              href: "#contact"
+              text: "Enviar email",
+              href: "mailto:rbbstudios123@gmail.com"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/faceless-person-writing-notebook-near-stationery-laptop-table_23-2148128433.jpg",
             imageAlt: "Faceless person writing in notebook near stationery and laptop on table"
@@ -535,6 +535,7 @@ export default function HomePage() {
           tag="Contacto"
           title="Diseñemos tu nuevo sitio web."
           mutedTitle="sitio web."
+          contactEmail="rbbstudios123@gmail.com"
           nameLabel="Nombre"
           emailLabel="Email corporativo"
           companyLabel="Tu restaurante"
